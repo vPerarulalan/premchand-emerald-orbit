@@ -4,7 +4,7 @@ import { detectContactSpam } from './contact-schema';
 // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
 // (ends with /exec — from Deploy → Manage deployments in Apps Script)
 // ============================================================
-export const APPS_SCRIPT_WEB_APP_URL = 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE';
+export const APPS_SCRIPT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzmd46tglTJ-ENeZr-zN9xj34vAanYLkkAuteDIMxTE0KAIthX77dqmyw2JAv3TYEE6/exec';
 
 export function isAppsScriptConfigured(url: string = APPS_SCRIPT_WEB_APP_URL): boolean {
   return /^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/.test(url.trim());
